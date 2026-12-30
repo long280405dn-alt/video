@@ -3608,5 +3608,12 @@
    "phòng bếpp"
   ],
   "moi": true
+ },
+ "nha_tam": {
+  "ten": "nhà tắm",
+  "tu_khoa": [
+   "nhà tắm"
+  ],
+  "moi": true
  }
 }
