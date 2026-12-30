@@ -3622,5 +3622,12 @@
    "sân bóng"
   ],
   "moi": true
+ },
+ "san_bongg": {
+  "ten": "Sân Bóngg",
+  "tu_khoa": [
+   "sân bóngg"
+  ],
+  "moi": true
  }
 }
