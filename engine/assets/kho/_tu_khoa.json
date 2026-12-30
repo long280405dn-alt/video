@@ -3615,5 +3615,12 @@
    "nhà tắm"
   ],
   "moi": true
+ },
+ "san_bong": {
+  "ten": "sân bóng",
+  "tu_khoa": [
+   "sân bóng"
+  ],
+  "moi": true
  }
 }
