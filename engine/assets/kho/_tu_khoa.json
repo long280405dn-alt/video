@@ -3601,5 +3601,12 @@
    "gội đầu"
   ],
   "may_ve": 1
+ },
+ "phong_bepp": {
+  "ten": "phòng bếpp",
+  "tu_khoa": [
+   "phòng bếpp"
+  ],
+  "moi": true
  }
 }
